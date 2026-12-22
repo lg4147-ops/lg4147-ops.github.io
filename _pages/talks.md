@@ -5,6 +5,13 @@ permalink: /talks/
 author_profile: true
 ---
 
+### Modelling light collection in a chicken cone photoreceptor
+
+Course presentation · Computational Electromagnetics · NYU Courant · Fall 2026  
+Liyan Gong
+
+[View slides (PDF)]({{ '/files/talks/chicken-cone-photoreceptor-slides.pdf' | relative_url }}) · [Project overview]({{ '/research/chicken-cone-photoreceptor/' | relative_url }})
+
 ### Coherent response and residual fluctuations in a light-modulated circadian oscillator
 
 AML Meeting · CIMS, NYU · October 16, 2026  

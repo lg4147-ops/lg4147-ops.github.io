@@ -67,6 +67,7 @@ My coursework and expository notes are organized by semester below. Each course 
       <td><ul>
         <li><a href="{{ '/notes/computational-electromagnetics/' | relative_url }}">Computational Electromagnetics</a>
 <p class="course-summary">Maxwell's equations, electromagnetic wave propagation, integral equations, and fast numerical methods.</p>
+<p class="course-summary">Final project · <a href="{{ '/research/chicken-cone-photoreceptor/' | relative_url }}">Modelling light collection in a chicken cone photoreceptor</a></p>
         </li>
         <li><a href="{{ '/notes/mechanics/' | relative_url }}">Mechanics</a>
 <p class="course-summary">Lagrangian and Hamiltonian mechanics, variational principles, dispersive waves, and particle and field dynamics.</p>

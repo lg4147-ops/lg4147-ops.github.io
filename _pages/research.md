@@ -28,6 +28,24 @@ My contributions include deriving and testing the variance and correlation decom
 
 [Read about the project]({{ '/research/circadian-oscillator/' | relative_url }}){: .btn .btn--primary }
 
+## Modelling light collection in a chicken cone photoreceptor
+
+**Course project · Computational Electromagnetics · Fall 2026**
+
+Does a tiny oil droplet help a chicken cone absorb more violet light? I used Maxwell’s equations to compare the same cone with and without the droplet. In my 3D model, the droplet focused light sharply at the centre, yet the total power crossing a detector near the entrance rose by only about 5%. The effect on energy absorption over the full length of the cone’s outer segment depended strongly on the droplet’s refractive index.
+
+<figure style="width:100%;max-width:680px;margin:1em auto;">
+  <a href="{{ '/research/chicken-cone-photoreceptor/' | relative_url }}" aria-label="Read about light collection in a chicken cone photoreceptor">
+    <img src="{{ '/images/research/cone-axial-flux.png' | relative_url }}"
+         width="1720" height="544" style="display:block;width:100%;height:auto;margin:0 auto;"
+         alt="Axial energy flux at 417 nm. Without the droplet, light spreads across the outer segment. With the droplet, a narrow beam forms along its axis."
+         loading="lazy" decoding="async">
+  </a>
+  <figcaption>Simulated light flow at 417 nm. The dashed lines mark the detector 1 µm inside the outer segment.</figcaption>
+</figure>
+
+[Read about the project]({{ '/research/chicken-cone-photoreceptor/' | relative_url }}){: .btn .btn--primary }
+
 ## Undergraduate thesis
 
 **Physics-informed neural networks for the semiclassical Schrödinger equation**
