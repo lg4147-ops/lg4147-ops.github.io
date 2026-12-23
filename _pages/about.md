@@ -1,6 +1,7 @@
 ---
 permalink: /
 title: "About"
+browser_title: "Liyan Gong | NYU Courant"
 author_profile: true
 redirect_from:
   - /about/

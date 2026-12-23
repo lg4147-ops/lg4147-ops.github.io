@@ -72,6 +72,9 @@ My coursework and expository notes are organized by semester below. Each course 
         <li><a href="{{ '/notes/mechanics/' | relative_url }}">Mechanics</a>
 <p class="course-summary">Lagrangian and Hamiltonian mechanics, variational principles, dispersive waves, and particle and field dynamics.</p>
         </li>
+        <li><a href="{{ '/notes/geophysical-fluid-dynamics/' | relative_url }}">Geophysical Fluid Dynamics</a>
+<p class="course-summary">Rotating and stratified flows, potential vorticity inversion, Rossby edge waves, and baroclinic instability.</p>
+        </li>
       </ul></td>
     </tr>
   </tbody>
